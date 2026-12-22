@@ -1,10 +1,10 @@
 ## Game over
 
-End the game when the ice reaches the player.
+End the game when the **ice** reaches the **player**.
 
 ## Step 1
 
-Click on the **player sprite**.
+Click on the **player** sprite.
 
 ![player sprite](images/player-sprite.png){:width="80px"}
 
@@ -29,7 +29,7 @@ wait until <touching (ice v)?>
 
 > [!TIP]
 >
-> The `stop other scripts`{:class="block3control"} block can be found in the drop-down of `stop all`{:class="block3control"}.
+> The `stop other scripts`{:class="block3control"} block can be found in the drop-down menu of `stop all`{:class="block3control"}.
 >
 > ![Choosing other scripts in sprite from the stop all drop-down.](images/stop-other.gif){:width="450px"}
 
@@ -46,4 +46,4 @@ stop [other scripts in sprite v]
 
 ## Now run your code
 
-Click the **Green Flag** and let the **ice** reach the **player**. Check that the game stops.
+Click the **green flag** and let the **ice** reach the **player**. Check that the game stops.

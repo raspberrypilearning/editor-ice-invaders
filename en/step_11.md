@@ -6,7 +6,7 @@ Make a clone of the ice cube.
 
 ## Step 1
 
-Click on the **ice sprite**.
+Click on the **ice** sprite.
 
 ## Step 2
 
@@ -30,7 +30,7 @@ go to x: (139) y: (-120)
 
 ## Now run your code
 
-Click the **Green Flag** and check that a second **ice** cube appears above the first.
+Click the **green flag** and check that a second **ice** cube appears above the first.
 
 > [!TIP]
 >

@@ -1,6 +1,6 @@
 ## Create the ice
 
-Make an ice cube for the puck to pop.
+Make an ice cube for the **puck** to pop.
 
 ## Step 1
 
@@ -10,7 +10,7 @@ Hover over the **Choose a Sprite** button and click **Paint**.
 
 ## Step 2
 
-Draw an **ice** cube and position it in the centre of paint window.
+Draw an ice cube and position it in the centre of the paint window.
 
 ![The paint tools with the Brush tool selected.](images/paint-tool.png){:width="150px"}
 

@@ -1,10 +1,10 @@
-## Add shoot sound
+## Add a shoot sound
 
-Play a sound when the player shoots the puck.
+Make a sound play when the **player** shoots the **puck**.
 
 ![player sprite](images/player-sprite.png){:width="80px"}
 
-You're still working on the **player sprite**.
+You're still working on the **player** sprite.
 
 ## Step 1
 
@@ -20,7 +20,7 @@ Click **Choose a Sound**.
 
 ## Step 3
 
-Pick a sound that will work for a swing from the library.
+Pick a sound from the library that will work for shooting the **puck**.
 
 ![The Choose a Sound library.](images/sounds-list.png){:width="450px"}
 
@@ -38,4 +38,4 @@ switch costume to (stand v)
 
 ## Now run your code
 
-Click the **Green Flag**. Shoot the **puck** and check that your sound plays.
+Click the **green flag**. Shoot the **puck** and check that your sound plays.

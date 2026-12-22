@@ -1,10 +1,10 @@
 ## Shoot the puck
 
-Send the puck flying when the mouse is released.
+Send the **puck** flying when the mouse is released.
 
 ![puck sprite](images/puck-sprite.png){:width="80px"}
 
-You're still working on the **puck sprite**.
+You're still working on the **puck** sprite.
 
 ## Step 1
 
@@ -52,7 +52,7 @@ end
 
 ## Now run your code
 
-Click the **Green Flag** and then click. Check that the **puck** flies off in the direction you aimed at.
+Click the **green flag** and then click. Check that the **puck** flies off in the direction you aimed at.
 
 ![The puck flies off in the direction aimed when the mouse is released.](images/step-5.gif){:width="450px"}
  

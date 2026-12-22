@@ -4,7 +4,7 @@ Count the ice cubes that get hit.
 
 ![ice sprite](images/ice-sprite.png){:width="80px"}
 
-You're still working on the **ice sprite**.
+You're still working on the **ice** sprite.
 
 ## Step 1
 
@@ -41,4 +41,4 @@ delete this clone
 
 ## Now run your code
 
-Click the **Green Flag** and shoot the **puck** at the **ice**. Check that the score goes up by one for every **ice** cube hit.
+Click the **green flag** and shoot the **puck** at the **ice**. Check that the score goes up by one for every ice cube hit.

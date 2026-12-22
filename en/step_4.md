@@ -1,10 +1,10 @@
 ## Move the puck
 
-Move the puck to the end of the blade.
+Move the **puck** to the end of the **stick**.
 
 ![puck sprite](images/puck-sprite.png){:width="80px"}
 
-You're still working on the **puck sprite**.
+You're still working on the **puck** sprite.
 
 ## Step 1
 
@@ -21,7 +21,7 @@ end
 
 ## Step 2
 
-Set the `rotation style` to 'don't rotate' so that it stops turning.
+Set the **puck**'s `rotation style` to 'don't rotate' so that it stops turning.
 
 Then make it 'not draggable' with a `set drag mode` block.
 
@@ -38,6 +38,6 @@ end
 
 ## Now run your code
 
-Click the **Green Flag** and check that the **puck** sits on the blade of the **stick**.
+Click the **green flag** and check that the **puck** sits on the blade of the **stick**.
 
 ![The puck sits on the blade of the stick and moves with it as the mouse moves.](images/step-4.gif){:width="450px"}

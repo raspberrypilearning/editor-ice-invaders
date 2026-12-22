@@ -4,11 +4,11 @@ Make the puck follow the stick.
 
 ![puck sprite](images/puck-sprite.png){:width="80px"}
 
-You're still working on the **puck sprite**.
+You're still working on the **puck** sprite.
 
 ## Step 1
 
-Add a `when I receive`{:class="block3events"} block and choose `reset`{:class="block3events"} from the drop-down.
+Add a `when I receive`{:class="block3events"} block and choose `reset`{:class="block3events"} from the drop-down menu.
 
 Then add a `repeat until`{:class="block3control"} loop with a `mouse down?`{:class="block3sensing"} block.
 
@@ -32,13 +32,13 @@ end
 
 > [!TIP]
 >
-> Use the drop-down to select **stick**.
+> Use the drop-down menu to select **stick**.
 >
-> ![The go to block drop-down with stick in the list.](images/goto-stick.png){:width="250px"}
+> ![The go to block drop-down menu with stick in the list.](images/goto-stick.png){:width="250px"}
 
 ## Now run your code
 
-Click the **Green Flag** and check that the **puck** follows the **stick**.
-You can move it to the blade in the next step.
+Click the **green flag** and check that the **puck** follows the **stick**.
+You can move the **puck** to the blade (the end of the **stick**) in the next step.
 
 ![The puck follows the stick but sits in the wrong place.](images/step-3.gif){:width="450px"}

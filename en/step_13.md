@@ -1,14 +1,14 @@
 ## Move the ice
 
-The ice moves across the stage, getting closer to the player.
+Make the **ice** move across the stage, so it gets closer to the **player**.
 
 ![ice sprite](images/ice-sprite.png){:width="80px"}
 
-You're still working on the **ice sprite**.
+You're still working on the **ice** sprite.
 
 ## Step 1
 
-First make a speed for the **ice**.
+First, make a speed for the **ice**.
 Make a variable called `ice speed`{:class="block3variables"} for all sprites.
 
 ![The Make a Variable button in Scratch.](images/make-a-variable.png){:width="250px"}
@@ -51,7 +51,7 @@ end
 
 ## Now run your code
 
-Click the **Green Flag**. Check that the **ice** moves towards the **player**.
+Click the **green flag**. Check that the **ice** moves towards the **player**.
 
 > [!TIP]
 >

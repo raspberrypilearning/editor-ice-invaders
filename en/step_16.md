@@ -4,7 +4,7 @@ Make an ice cube disappear when the puck hits it.
 
 ![ice sprite](images/ice-sprite.png){:width="80px"}
 
-You're still working on the **ice sprite**.
+You're still working on the **ice** sprite.
 
 ## Step 1
 
@@ -29,6 +29,6 @@ wait until <touching (puck v)?>
 
 ## Now run your code
 
-Click the **Green Flag** and shoot the **puck** at the **ice**. Check that the **ice** cube disappears when the **puck** hits it.
+Click the **green flag** and shoot the **puck** at the **ice**. Check that each cube of **ice** disappears when the **puck** hits it.
 
 ![An ice cube disappears when the puck hits it.](images/step-16.gif){:width="450px"}
