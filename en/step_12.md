@@ -1,12 +1,12 @@
 ## Repeat clones
 
-Create six ice cubes in a line above the original ice cube.
+Create six ice clones in a line above the original ice cube.
 
 ![ice sprite](images/ice-sprite.png){:width="80px"}
 
 You're still working on the **ice** sprite.
 
-Put the two blocks inside a `repeat`{:class="block3control"} loop set to `6`.
+Put the `create clone`{:class="block3control"} and `change y`{:class="block3motion"} blocks inside a `repeat`{:class="block3control"} loop set to `6`{:class="block3control"}.
 
 ```blocks3
 when green flag clicked

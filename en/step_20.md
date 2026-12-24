@@ -10,7 +10,7 @@ Click on the **player** sprite.
 
 ## Step 2
 
-Add a new green flag block that `waits until`{:class="block3control"} it is `touching`{:class="block3sensing"} the **ice**.
+Add a new green flag block that `waits until`{:class="block3control"} the **player** is `touching`{:class="block3sensing"} the **ice**.
 
 ```blocks3
 +when green flag clicked

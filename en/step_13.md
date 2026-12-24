@@ -9,13 +9,15 @@ You're still working on the **ice** sprite.
 ## Step 1
 
 First, make a speed for the **ice**.
-Make a variable called `ice speed`{:class="block3variables"} for all sprites.
+Make a variable called `ice speed`{:class="block3variables"} **For all sprites**.
 
 ![The Make a Variable button in Scratch.](images/make-a-variable.png){:width="250px"}
 
+![The New Variable window with ice speed typed in and For all sprites selected.](images/ice-speed-var.png){:width="250px"}
+
 ## Step 2
 
-Set `ice speed`{:class="block3variables"} to `3`. This is how often more **ice** will appear.
+Set `ice speed`{:class="block3variables"} to `3`{:class="block3variables"}. This is how often more **ice** will appear.
 
 ```blocks3
 when green flag clicked

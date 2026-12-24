@@ -52,7 +52,7 @@ end
 
 ## Now run your code
 
-Click the **green flag** and then click. Check that the **puck** flies off in the direction you aimed at.
+Click the **green flag** and then click anywhere on the stage. Check that the **puck** flies off in the direction you aimed at.
 
 ![The puck flies off in the direction aimed when the mouse is released.](images/step-5.gif){:width="450px"}
  

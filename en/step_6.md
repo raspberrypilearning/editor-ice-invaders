@@ -18,7 +18,7 @@ Hover over the `move`{:class="block3motion"} and `on edge`{:class="block3motion"
 
 Add a `less than`{:class="block3operators"} block with `timer`{:class="block3sensing"} in the first box.
 
-Then type `1` into the second box.
+Then type `1`{:class="block3operators"} into the second box.
 
 ```blocks3
 wait until <not <mouse down?>>
@@ -53,6 +53,6 @@ end
 
 ## Now run your code
 
-Click the **green flag** and shoot the **puck**. Check that the **puck** stops after `1` second.
+Click the **green flag** and shoot the **puck**. Check that the **puck** stops after `1`{:class="block3operators"} second.
 
 ![The puck stops one second after it is shot.](images/step-6.gif){:width="450px"}

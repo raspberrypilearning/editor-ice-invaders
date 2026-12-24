@@ -8,7 +8,7 @@ You're still working on the **puck** sprite.
 
 ## Step 1
 
-`Move`{:class="block3motion"} the **puck** `130` steps to position it on the blade of the **stick**.
+`Move`{:class="block3motion"} the **puck** `130`{:class="block3motion"} steps to position it on the blade of the **stick**.
 
 ```blocks3
 when I receive [reset v]

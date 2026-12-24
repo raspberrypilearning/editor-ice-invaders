@@ -19,7 +19,7 @@ go to x: (139) y: (-120)
 
 ## Step 3
 
-Add a `create clone`{:class="block3control"} block and then `change y`{:class="block3motion"} by `45`.
+Add a `create clone`{:class="block3control"} block and then `change y`{:class="block3motion"} by `45`{:class="block3motion"}.
 
 ```blocks3
 when green flag clicked
@@ -34,6 +34,6 @@ Click the **green flag** and check that a second **ice** cube appears above the 
 
 > [!TIP]
 >
-> You may need to change the number to suit your sprite.
+> If the **ice** cubes overlap or are too far apart, change the number in the `change y`{:class="block3motion"} block to suit the size of your sprite.
 
 ![Two ice cubes on the stage, one above the other, with the player and stick.](images/step-11.png){:width="450px"}

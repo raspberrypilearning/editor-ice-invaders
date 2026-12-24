@@ -22,7 +22,7 @@ Click **Choose a Sound** and pick one from the library that will work for bursti
 
 In the **Code** tab, add a `start sound`{:class="block3sound"} block and choose your sound.
 
-Then add a `wait`{:class="block3control"} block set to `0.05` seconds.
+Then add a `wait`{:class="block3control"} block set to `0.05`{:class="block3control"} seconds.
 
 ```blocks3
 when I start as a clone
